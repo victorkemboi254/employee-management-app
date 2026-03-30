@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View All Contacts - Employee Management</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <nav class="sidebar">
+        <div class="user-profile">
+            <div class="user-avatar">VK</div>
+            <div class="user-info">
+                <h4>VICTOR KEMBOI</h4>
+                <p><span class="status online"></span> Online</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li>
+                <a href="index.html">
+                    <i class='bx bx-home-alt'></i>
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="new-contact.html">
+                    <i class='bx bx-user-plus'></i>
+                    <span>Add New Contact</span>
+                </a>
+            </li>
+            <li>
+                <a href="view-contacts.html" class="active">
+                    <i class='bx bx-table'></i>
+                    <span>View All Contacts</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-nav">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span class="divider">|</span>
+                <a href="new-contact.html">New Contact</a> <span class="divider">|</span>
+                <a href="view-contacts.html" class="active">View All Contacts</a>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            <h2 class="section-title">Employee Contacts</h2>
+
+            <div class="table-container">
+                <table class="contacts-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Tools</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Alvin Kilimo</td>
+                            <td>+254722784865</td>
+                            <td>alvinkilimo145@yahoo.com</td>
+                            <td>Marketing</td>
+                            <td class="action-buttons">
+                                <button class="btn-sm btn-info" onclick="viewDetails('Ami Mutiga')"><i
+                                        class='bx bx-show'></i> Details</button>
+                                <button class="btn-sm btn-warning" onclick="editEmployee()"><i class='bx bx-edit'></i>
+                                    Edit</button>
+                                <button class="btn-sm btn-danger" onclick="deleteEmployee()"><i class='bx bx-trash'></i>
+                                    Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Joy Olive</td>
+                            <td>+254737569275</td>
+                            <td>jolive01@gmail.com</td>
+                            <td>HR</td>
+                            <td class="action-buttons">
+                                <button class="btn-sm btn-info" onclick="viewDetails('Carey Nyokabi')"><i
+                                        class='bx bx-show'></i> Details</button>
+                                <button class="btn-sm btn-warning" onclick="editEmployee()"><i class='bx bx-edit'></i>
+                                    Edit</button>
+                                <button class="btn-sm btn-danger" onclick="deleteEmployee()"><i class='bx bx-trash'></i>
+                                    Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Griffins Kiptoo</td>
+                            <td>+254102356749</td>
+                            <td>dudley@gmail.com</td>
+                            <td>IT</td>
+                            <td class="action-buttons">
+                                <button class="btn-sm btn-info" onclick="viewDetails('Dudley Nyaboko Nyaega')"><i
+                                        class='bx bx-show'></i> Details</button>
+                                <button class="btn-sm btn-warning" onclick="editEmployee()"><i class='bx bx-edit'></i>
+                                    Edit</button>
+                                <button class="btn-sm btn-danger" onclick="deleteEmployee()"><i class='bx bx-trash'></i>
+                                    Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Charity Anyango</td>
+                            <td>+254723680865</td>
+                            <td>charanyango@hotmail.com</td>
+                            <td>Finance</td>
+                            <td class="action-buttons">
+                                <button class="btn-sm btn-info" onclick="viewDetails('Charles Onyango')"><i
+                                        class='bx bx-show'></i> Details</button>
+                                <button class="btn-sm btn-warning" onclick="editEmployee()"><i class='bx bx-edit'></i>
+                                    Edit</button>
+                                <button class="btn-sm btn-danger" onclick="deleteEmployee()"><i class='bx bx-trash'></i>
+                                    Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Joshua Baraka</td>
+                            <td>+254754697543</td>
+                            <td>joshuab35@gmail.com</td>
+                            <td>Operations</td>
+                            <td class="action-buttons">
+                                <button class="btn-sm btn-info" onclick="viewDetails('Christine Mogere')"><i
+                                        class='bx bx-show'></i> Details</button>
+                                <button class="btn-sm btn-warning" onclick="editEmployee()"><i class='bx bx-edit'></i>
+                                    Edit</button>
+                                <button class="btn-sm btn-danger" onclick="deleteEmployee()"><i class='bx bx-trash'></i>
+                                    Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

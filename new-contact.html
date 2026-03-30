@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Contact - Employee Management</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <nav class="sidebar">
+        <div class="user-profile">
+            <div class="user-avatar">VK</div>
+            <div class="user-info">
+                <h4>VICTOR KEMBOI</h4>
+                <p><span class="status online"></span> Online</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li>
+                <a href="index.html">
+                    <i class='bx bx-home-alt'></i>
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="new-contact.html" class="active">
+                    <i class='bx bx-user-plus'></i>
+                    <span>Add New Contact</span>
+                </a>
+            </li>
+            <li>
+                <a href="view-contacts.html">
+                    <i class='bx bx-table'></i>
+                    <span>View All Contacts</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-nav">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span class="divider">|</span>
+                <a href="new-contact.html" class="active">New Contact</a> <span class="divider">|</span>
+                <a href="view-contacts.html">View All Contacts</a>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Add New Contact</h2>
+                    <button type="button" class="close-btn">&times;</button>
+                </div>
+                <form action="view-contacts.html" method="GET" class="contact-form">
+                    <div class="form-group row">
+                        <label for="idNumber" class="col-form-label">ID Number</label>
+                        <div class="col-input">
+                            <input type="text" id="idNumber" name="idNumber" placeholder="Enter Identification Number"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="firstName" class="col-form-label">Firstname</label>
+                        <div class="col-input">
+                            <input type="text" id="firstName" name="firstName" placeholder="Enter First Name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="lastName" class="col-form-label">Lastname</label>
+                        <div class="col-input">
+                            <input type="text" id="lastName" name="lastName" placeholder="Enter Last Name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group row inline-radio">
+                        <label class="col-form-label">Gender</label>
+                        <div class="col-input radio-group">
+                            <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                            <label><input type="radio" name="gender" value="Female"> Female</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="phone" class="col-form-label">Phone</label>
+                        <div class="col-input">
+                            <input type="tel" id="phone" name="phone" placeholder="+2547---" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="email" class="col-form-label">Email</label>
+                        <div class="col-input">
+                            <input type="email" id="email" name="email" placeholder="Enter Email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="address" class="col-form-label">Address</label>
+                        <div class="col-input">
+                            <input type="text" id="address" name="address" placeholder="Enter Address">
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="dob" class="col-form-label">Date of Birth</label>
+                        <div class="col-input">
+                            <input type="date" id="dob" name="dob">
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="department" class="col-form-label">Department</label>
+                        <div class="col-input">
+                            <input type="text" id="department" name="department" placeholder="Enter Department"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label for="position" class="col-form-label">Position</label>
+                        <div class="col-input">
+                            <select id="position" name="position">
+                                <option value="">- Select Position if Official -</option>
+                                <option value="Manager">Manager</option>
+                                <option value="Developer">Developer</option>
+                                <option value="Designer">Designer</option>
+                                <option value="HR">HR</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-footer">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>

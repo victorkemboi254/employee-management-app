@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <meta name="description" content="A simple application to manage employee contact details.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons for modern icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="user-profile">
+            <div class="user-avatar">VK</div>
+            <div class="user-info">
+                <h4>VICTOR KEMBOI</h4>
+                <p><span class="status online"></span> Online</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" class="active">
+                    <i class='bx bx-home-alt'></i>
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="new-contact.html">
+                    <i class='bx bx-user-plus'></i>
+                    <span>Add New Contact</span>
+                </a>
+            </li>
+            <li>
+                <a href="view-contacts.html">
+                    <i class='bx bx-table'></i>
+                    <span>View All Contacts</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Navigation structure -->
+        <header class="top-nav">
+            <div class="breadcrumb">
+                <a href="index.html" class="active">Home</a> <span class="divider">|</span>
+                <a href="new-contact.html">New Contact</a> <span class="divider">|</span>
+                <a href="view-contacts.html">View All Contacts</a>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            <h1 class="page-title">Employee Management System</h1>
+            <p class="welcome-message">Our Employee Management System (EMS) is an all-in-one digital workspace designed
+                to streamline HR operations. From automated attendance and seamless payroll to performance tracking and
+                real-time analytics, we provide the tools you need to manage your greatest asset—your people.</p>
+
+            <h2 class="section-title">Dashboard</h2>
+            <div class="dashboard-cards">
+                <div class="card card-blue">
+                    <div class="card-content">
+                        <h3>5</h3>
+                        <p>No. of Positions</p>
+                    </div>
+                    <div class="card-icon">
+                        <i class='bx bx-briefcase'></i>
+                    </div>
+                    <a href="#" class="card-footer">More info <i class='bx bx-right-arrow-circle'></i></a>
+                </div>
+
+                <div class="card card-green">
+                    <div class="card-content">
+                        <h3>50</h3>
+                        <p>No. of Contacts</p>
+                    </div>
+                    <div class="card-icon">
+                        <i class='bx bx-group'></i>
+                    </div>
+                    <a href="view-contacts.html" class="card-footer">More info <i
+                            class='bx bx-right-arrow-circle'></i></a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
